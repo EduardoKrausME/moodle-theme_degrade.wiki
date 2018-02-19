@@ -14,7 +14,7 @@ Download the file degrade.zip at [https://github.com/EduardoKrausME/moodle-theme
 
 After going in _Site Administration_ >> _Notices_ and install the Degrade theme.
 
-# Por FTP
+# FTP
 
 Download the file degrade.zip in [https://github.com/EduardoKrausME/moodle-theme_degrade/releases/latest](https://github.com/EduardoKrausME/moodle-theme_degrade/releases/latest) unzip and send all downloaded files to the folder ``[pasta_instalacao_moodle]/theme/``
 
